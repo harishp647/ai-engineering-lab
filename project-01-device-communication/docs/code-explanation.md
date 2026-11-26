@@ -19,10 +19,8 @@
 | Code | Meaning |
 |---|---|
 | `import os` | Read environment configuration |
-| `import sys` | Exit with a message when configuration is missing |
 | `import requests` | HTTP client library |
-| `os.getenv('JETSON_IP')` | Read the Jetson IP from the environment (no hardcoded IP) |
-| `sys.exit(...)` | Stop early with a hint if JETSON_IP is unset |
+| `os.getenv(...)` | Read configured IP or use the default |
 | `f'http://{JETSON_IP}:8000/echo'` | Insert IP into URL |
 | `payload = {...}` | Create request dictionary |
 | `requests.post(..., json=payload, timeout=10)` | Serialize JSON and send POST with a timeout |
