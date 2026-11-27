@@ -8,5 +8,6 @@ Hands-on AI engineering projects using Python, NVIDIA Jetson, FastAPI, LLMs, RAG
 | [01 — Device communication](project-01-device-communication/README.md) | Python, FastAPI, REST, local networking | Original lab completed |
 | [02 — Remote Jetson monitoring](project-02-remote-monitoring/README.md) | psutil, tegrastats, remote REST monitoring | Implementation ready; hardware testing pending |
 | [03 — Streamlit dashboard](project-03-streamlit-dashboard/README.md) | Streamlit, pandas, live charts, REST integration | Implementation ready; hardware and browser testing pending |
+| [04 — YOLO object detection](project-04-yolo-object-detection/README.md) | Computer vision, CUDA, model inference, image upload | Implementation ready; hardware testing pending |
 
 Start with the Project 1 study guide, then review the code explanations and revision notes. Keep virtual environments and credentials out of Git.
