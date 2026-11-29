@@ -1,0 +1,2 @@
+# Project 09 — Distributed AI Assistant
+Capstone: Streamlit, LangGraph, MCP stdio, local Qwen, PDF RAG, YOLO and Jetson monitoring. Implementation ready; runtime tests pending. One selected task per turn, display-only chat history, no autonomous loops. See [setup](docs/step-by-step-guide.md), [architecture](docs/architecture.md), [code](docs/code-explanation.md), [troubleshooting](docs/troubleshooting.md), [revision](docs/revision-notes.md), [demo](docs/demo-guide.md).
