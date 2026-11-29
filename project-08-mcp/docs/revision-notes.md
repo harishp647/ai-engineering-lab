@@ -1,0 +1,2 @@
+# Revision
+Host owns user interaction; client manages MCP connection; server exposes capabilities. Tools are callable operations, resources are readable context, prompts are reusable templates. This lab implements tools only. MCP is not an LLM, agent framework or REST replacement. stdio is local process transport; Streamable HTTP is a network transport not used here. Discovery and invocation are separate from model deciding which tool to call. Next: integrate MCP with agent routing.
