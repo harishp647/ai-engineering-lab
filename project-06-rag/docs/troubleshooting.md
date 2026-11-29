@@ -1,0 +1,11 @@
+# Troubleshooting
+- 503 / 502: check Jetson llama.cpp on 8080 and gateway on 8002; use Project 5 startup commands.
+- Connection refused from Alienware: verify Jetson IP, LAN connectivity and gateway bind address; do not expose ports publicly.
+- Embedding download failure: verify internet and Hugging Face access; retry indexing. No API key normally required for this public model.
+- PyTorch install failure: use Python 3.11 and the Windows CPU wheel index. Do not modify Jetson PyTorch.
+- Empty PDF text: scanned PDFs require OCR, not implemented.
+- Wrong answer: inspect evidence, try a more specific question, adjust top-k. Similarity is not probability; no calibrated rejection threshold yet.
+- 422: inspect gateway validation; prompt budget is 2000 characters, output 256 tokens.
+- Context overflow: use shorter question or fewer chunks; character count is not a token guarantee.
+- Slow indexing: first download and CPU embeddings take time; use a smaller PDF.
+- Truncated output: gateway caps generation at 256 tokens; ask a concise question.
