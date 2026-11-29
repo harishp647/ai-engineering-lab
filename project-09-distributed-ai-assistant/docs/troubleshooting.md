@@ -1,0 +1,2 @@
+# Troubleshooting
+Connection refused: check the corresponding Jetson port and venv. Invalid route: use manual selection; small Qwen may not follow instructions. Memory pressure: stop YOLO or LLM when not needed; manual vision bypasses routing. PDF errors: use text-based PDF under 10 MiB, 100 pages. MCP subprocess stdout must contain only protocol traffic. First model download requires internet. Do not expose services publicly. Verify generated claims against evidence; citations are not guaranteed.
