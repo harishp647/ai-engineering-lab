@@ -1,0 +1,2 @@
+# Code explanation
+FastMCP decorators register callable tools (similar to Java annotations). The host opens a subprocess session, discovers tools and validates calls against a fixed allowlist. LangGraph router chooses one route; execute invokes the appropriate MCP tool. RAG retrieves local passages and sends a bounded prompt through generate_text. async with cleans up the session like try-with-resources. unpack handles text JSON and structured MCP results; isError indicates execution failure, not answer accuracy. Streamlit stores the last ten results for display only.
