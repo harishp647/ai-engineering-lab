@@ -1,0 +1,1 @@
+Reuse Project 2 (8000), Project 4 (8001), Project 5 (8002 and llama.cpp 8080). No new Jetson packages. Start only necessary models if memory is tight. Manual vision route works without LLM routing. Use trusted LAN only.
