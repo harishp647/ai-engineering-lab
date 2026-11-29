@@ -1,0 +1,2 @@
+-r ../../project-07-agentic-ai/alienware/requirements.txt
+-r ../../project-08-mcp/alienware/requirements.txt
