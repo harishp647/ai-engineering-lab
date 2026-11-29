@@ -10,5 +10,6 @@ Hands-on AI engineering projects using Python, NVIDIA Jetson, FastAPI, LLMs, RAG
 | [03 — Streamlit dashboard](project-03-streamlit-dashboard/README.md) | Streamlit, pandas, live charts, REST integration | Implementation ready; hardware and browser testing pending |
 | [04 — YOLO object detection](project-04-yolo-object-detection/README.md) | Computer vision, CUDA, model inference, image upload | Implementation ready; hardware testing pending |
 | [05 — Local LLM inference](project-05-local-llm/README.md) | Generative AI, GGUF, quantization, llama.cpp, CUDA | Implementation ready; hardware testing pending |
+| [06 — Retrieval-Augmented Generation](project-06-rag/README.md) | PDF extraction, embeddings, cosine retrieval, grounded generation | Implementation ready; end-to-end testing pending |
 
 Start with the Project 1 study guide, then review the code explanations and revision notes. Keep virtual environments and credentials out of Git.
