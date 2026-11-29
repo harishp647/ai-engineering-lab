@@ -1,4 +1,5 @@
 import asyncio
+import traceback
 import base64
 import hashlib
 import streamlit as st
@@ -41,6 +42,9 @@ for item in history:
         result = item["result"]
         if result.get("error"):
             st.error(result["error"])
+            if result.get("debug_traceback"):
+                with st.expander("Technical error details"):
+                    st.code(result["debug_traceback"], language="text")
         else:
             st.text(result.get("answer", ""))
             if result.get("image"):
@@ -58,7 +62,8 @@ if question:
         with st.spinner("Running MCP workflow..."):
             result = asyncio.run(run_assistant(ip, question, override, index, encoder() if index is not None else None, image.getvalue() if image else None))
     except Exception as exc:
-        result = {"error": str(exc)}
+        result = {"error": str(exc), "debug_traceback": traceback.format_exc()}
+        traceback.print_exc()
     history.append({"question": question, "result": result})
     del history[:-10]
     st.rerun()
