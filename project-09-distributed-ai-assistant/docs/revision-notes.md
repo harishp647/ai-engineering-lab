@@ -1,0 +1,2 @@
+# Revision notes
+REST exposes services; MCP discovers and invokes standardized tools; LangGraph controls execution; RAG supplies evidence; YOLO detects objects; Qwen generates text. Capstone uses single-task routing, not autonomous planning. No persistent vector DB, authentication, production load tests, or conversational model memory. Future work: evaluation dataset, schema validation, secure transport, telemetry, resource limits and multi-step planning.
