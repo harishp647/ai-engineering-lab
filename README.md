@@ -12,5 +12,6 @@ Hands-on AI engineering projects using Python, NVIDIA Jetson, FastAPI, LLMs, RAG
 | [05 — Local LLM inference](project-05-local-llm/README.md) | Generative AI, GGUF, quantization, llama.cpp, CUDA | Implementation ready; hardware testing pending |
 | [06 — Retrieval-Augmented Generation](project-06-rag/README.md) | PDF extraction, embeddings, cosine retrieval, grounded generation | Implementation ready; end-to-end testing pending |
 | [07 — Agentic AI](project-07-agentic-ai/README.md) | LangGraph, model-based routing, tool execution | Implementation ready; testing pending |
+| [08 — Model Context Protocol](project-08-mcp/README.md) | MCP discovery, schemas, stdio, tool invocation | Implementation ready; testing pending |
 
 Start with the Project 1 study guide, then review the code explanations and revision notes. Keep virtual environments and credentials out of Git.
