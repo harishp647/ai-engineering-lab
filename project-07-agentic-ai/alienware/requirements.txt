@@ -1,0 +1,2 @@
+-r ../../project-06-rag/alienware/requirements.txt
+langgraph>=1,<2
