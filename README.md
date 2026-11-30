@@ -1,6 +1,10 @@
 # ai-engineering-lab
 Hands-on AI engineering projects using Python, NVIDIA Jetson, FastAPI, LLMs, RAG and Agentic AI.
 
+## Unified architecture and revision guide
+
+[**ARCHITECTURE.md — All nine projects**](ARCHITECTURE.md): master and individual Mermaid diagrams, execution flows, Java analogies, reported test results, service startup, troubleshooting and conference revision notes. The guide records the latest validation status; the original project table below retains its earlier status descriptions.
+
 ## Projects
 
 | Project | Learning focus | Status |
